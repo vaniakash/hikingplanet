@@ -37,6 +37,18 @@ export const metadata = {
 
 const articles = [
     {
+        id: 'kedarkantha-winter-trek-guide',
+        title: 'Kedarkantha Winter Trek: A First-Timer’s Guide',
+        tag: 'Winter Trek Guide',
+        excerpt:
+            'Planning Kedarkantha from Sankri? Learn what to pack for a first winter trek and what to check about snow, permits, and trail conditions before you leave.',
+        author: 'The HikingPlanet Team',
+        date: '2026-12-10',
+        readTime: '3 min read',
+        image: '/images/hero.webp',
+        href: '/blog/kedarkantha-winter-trek-guide',
+    },
+    {
         id: 'dayara-bugyal-trek-guide-2027',
         title: 'Dayara Bugyal Trek 2027: Itinerary, Cost, Altitude & Route Map',
         tag: 'Complete Trek Guide',
