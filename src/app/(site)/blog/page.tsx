@@ -28,12 +28,12 @@ export const metadata = {
 /* ── Static blog / guide data ── */
 const featuredPost = {
     tag: 'Trek Guide | Featured',
-    meta: 'January 2026 • By HikingPlanet Team',
-    title: 'Kedarkantha Trek — Complete Guide for Beginners',
+    meta: 'December 2026 • By HikingPlanet Team',
+    title: 'Kedarkantha Winter Trek: A First-Timer’s Guide',
     excerpt:
-        'Everything you need to know about one of the most popular winter treks in the Himalayas. From route maps to packing lists, get ready for the summit.',
+        'What to expect on a first winter trek from Sankri, what to pack, and what to confirm before you leave.',
     image: '/images/hero.webp',
-    href: '#',
+    href: '/blog/kedarkantha-winter-trek-guide',
 };
 
 const gridPosts = [
