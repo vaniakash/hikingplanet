@@ -37,6 +37,17 @@ export const metadata = {
 
 const articles = [
     {
+        id: 'deoriatal-chandrashila-winter-trek-guide',
+        title: "Deoriatal–Chandrashila in Winter: Snow, Difficulty & What to Check Before You Go",
+        tag: 'Winter Trek Guide',
+        excerpt: 'From Sari’s lake walk to the higher Chopta trail: what snow changes, how hard it feels, and what to check before leaving.',
+        author: 'The HikingPlanet Team',
+        date: '2026-12-12',
+        readTime: '4 min read',
+        image: '/images/hero.webp',
+        href: '/blog/deoriatal-chandrashila-winter-trek-guide',
+    },
+    {
         id: 'kedarkantha-winter-trek-guide',
         title: 'Kedarkantha Winter Trek: A First-Timer’s Guide',
         tag: 'Winter Trek Guide',
