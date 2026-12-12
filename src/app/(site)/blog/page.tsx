@@ -41,7 +41,7 @@ const gridPosts = [
         tag: 'Winter Trek Guide',
         title: "Deoriatal–Chandrashila in Winter: Snow, Difficulty & What to Check Before You Go",
         excerpt: 'Snow, difficulty and the road and trail checks to make before your Deoriatal–Chandrashila trek.',
-        image: '/images/hero.webp',
+        image: '/images/deoriatal-lake-chaukhamba.webp',
         href: '/blog/deoriatal-chandrashila-winter-trek-guide',
     },
     {

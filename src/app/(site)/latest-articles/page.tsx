@@ -44,7 +44,7 @@ const articles = [
         author: 'The HikingPlanet Team',
         date: '2026-12-12',
         readTime: '4 min read',
-        image: '/images/hero.webp',
+        image: '/images/deoriatal-lake-chaukhamba.webp',
         href: '/blog/deoriatal-chandrashila-winter-trek-guide',
     },
     {
