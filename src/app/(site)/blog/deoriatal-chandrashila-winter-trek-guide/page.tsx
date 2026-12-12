@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import Image from 'next/image';
 
 const title = "Deoriatal–Chandrashila in Winter: Snow, Difficulty & What to Check Before You Go";
 const description = "Plan the winter trek from Sari to Deoriatal and from Chopta toward Tungnath and Chandrashila. Know what snow changes and what to verify before travelling.";
@@ -9,7 +10,7 @@ export const metadata: Metadata = {
     title,
     description,
     alternates: { canonical: url },
-    openGraph: { title, description, type: 'article', url, publishedTime: '2026-12-12' },
+    openGraph: { title, description, type: 'article', url, publishedTime: '2026-12-12', images: [{ url: '/images/deoriatal-lake-chaukhamba.webp', width: 1440, height: 782, alt: 'Deoriatal Lake at sunrise' }] },
 };
 
 export default function DeoriatalChandrashilaWinterGuide() {
@@ -23,6 +24,19 @@ export default function DeoriatalChandrashilaWinterGuide() {
                     <p className="mt-5 text-lg leading-8">{description}</p>
                     <p className="mt-5 text-sm">HikingPlanet Team · <time dateTime="2026-12-12">12 December 2026</time></p>
                 </header>
+                <figure className="mb-9">
+                    <Image
+                        src="/images/deoriatal-lake-chaukhamba.webp"
+                        alt="Snow-covered Himalayan peaks reflected in Deoriatal Lake near Sari, Uttarakhand"
+                        width={1440}
+                        height={782}
+                        sizes="(max-width: 816px) calc(100vw - 48px), 768px"
+                        className="h-auto w-full rounded-2xl"
+                    />
+                    <figcaption className="mt-2 text-sm leading-6 text-[#1F2F24]/80">
+                        Deoriatal Lake at sunrise. Photo: <a className="underline" href="https://commons.wikimedia.org/wiki/File:Deoriatal.jpg">Paritosh.raturi via Wikimedia Commons</a>, <a className="underline" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Resized and converted to WebP; this is not a current trail report.
+                    </figcaption>
+                </figure>
                 <div className="space-y-9 text-base leading-8 sm:text-lg">
                     <section>
                         <h2 className="mb-2 font-serif text-2xl font-bold">Two walks, two different winter experiences</h2>
