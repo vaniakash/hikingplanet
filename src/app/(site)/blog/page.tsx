@@ -38,6 +38,13 @@ const featuredPost = {
 
 const gridPosts = [
     {
+        tag: 'Winter Trek Guide',
+        title: "Deoriatal–Chandrashila in Winter: Snow, Difficulty & What to Check Before You Go",
+        excerpt: 'Snow, difficulty and the road and trail checks to make before your Deoriatal–Chandrashila trek.',
+        image: '/images/hero.webp',
+        href: '/blog/deoriatal-chandrashila-winter-trek-guide',
+    },
+    {
         tag: 'Preparation Guide',
         title: 'What to Pack for a Himalayan Trek — Complete Checklist',
         excerpt: "Don't overpack or underprepare. A comprehensive list of essential gear for high-altitude trekking.",
